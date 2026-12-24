@@ -1,0 +1,146 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>alfamarapi</name>
+    </assembly>
+    <members>
+        <member name="M:EventBookingApi.Controllers.BookingsController.GetAll">
+            <summary>
+            Gets all bookings
+            </summary>
+            <returns>List of all bookings</returns>
+        </member>
+        <member name="M:EventBookingApi.Controllers.BookingsController.GetById(System.Int32)">
+            <summary>
+            Gets booking by ID
+            </summary>
+            <param name="id"></param>
+            <returns>Returns booking by ID</returns>
+        </member>
+        <member name="M:EventBookingApi.Controllers.BookingsController.GetByCustomerId(System.Int32)">
+            <summary>
+            Gets customer by ID
+            </summary>
+            <param name="customerId"></param>
+            <returns>Customer ID</returns>
+        </member>
+        <member name="M:EventBookingApi.Controllers.BookingsController.GetByTourId(System.Int32)">
+            <summary>
+            Gets tour by ID
+            </summary>
+            <param name="tourId"></param>
+            <returns>Tour ID</returns>
+        </member>
+        <member name="M:EventBookingApi.Controllers.BookingsController.Create(EventBookingApi.DTOs.CreateBookingDto)">
+            <summary>
+            Creates a new booking
+            </summary>
+            <param name="dto"></param>
+            <returns>New booking</returns>
+        </member>
+        <member name="M:EventBookingApi.Controllers.BookingsController.Update(System.Int32,EventBookingApi.DTOs.UpdateBookingDto)">
+            <summary>
+            Updates a booking by ID
+            </summary>
+            <param name="id"></param>
+            <param name="dto"></param>
+            <returns>Updated booking</returns>
+        </member>
+        <member name="M:EventBookingApi.Controllers.BookingsController.Delete(System.Int32)">
+            <summary>
+            Deletes booking by ID
+            </summary>
+            <param name="id"></param>
+            <returns>Booking deleted</returns>
+        </member>
+        <member name="M:EventBookingApi.Controllers.CustomersController.GetAll">
+            <summary>
+            Gets all customers
+            </summary>
+            <returns>List of customers</returns>
+        </member>
+        <member name="M:EventBookingApi.Controllers.CustomersController.GetById(System.Int32)">
+            <summary>
+            Gets customer by ID
+            </summary>
+            <param name="id"></param>
+            <returns>Matching ID</returns>
+        </member>
+        <member name="M:EventBookingApi.Controllers.CustomersController.Create(EventBookingApi.DTOs.CreateCustomerDto)">
+            <summary>
+            Creates a new customer
+            </summary>
+            <param name="dto"></param>
+            <returns>Created customer</returns>
+        </member>
+        <member name="M:EventBookingApi.Controllers.CustomersController.Login(EventBookingApi.DTOs.LoginDto)">
+            <summary>
+            Logs a customer in with email and password
+            </summary>
+            <param name="dto"></param>
+            <returns>The matching customer</returns>
+        </member>
+        <member name="M:EventBookingApi.Controllers.CustomersController.Update(System.Int32,EventBookingApi.DTOs.UpdateCustomerDto)">
+            <summary>
+            Updates a customer by ID
+            </summary>
+            <param name="id"></param>
+            <param name="dto"></param>
+            <returns>Updated customer</returns>
+        </member>
+        <member name="M:EventBookingApi.Controllers.CustomersController.Delete(System.Int32)">
+            <summary>
+            Deletes a customer by ID
+            </summary>
+            <param name="id"></param>
+            <returns>Customer deleted</returns>
+        </member>
+        <member name="M:EventBookingApi.Controllers.ToursController.GetAll">
+            <summary>
+            Gets all tours
+            </summary>
+            <returns>List of tours</returns>
+        </member>
+        <member name="M:EventBookingApi.Controllers.ToursController.GetById(System.Int32)">
+            <summary>
+            Gets an tour by ID
+            </summary>
+            <param name="id">The ID of the tour to retrieve</param>
+            <returns>Matching ID</returns>
+        </member>
+        <member name="M:EventBookingApi.Controllers.ToursController.GetBySlug(System.String)">
+            <summary>
+            Gets a tour by its slug
+            </summary>
+            <param name="slug">The URL slug of the tour</param>
+            <returns>Matching tour</returns>
+        </member>
+        <member name="M:EventBookingApi.Controllers.ToursController.Create(EventBookingApi.DTOs.CreateTourDto)">
+            <summary>
+            Creates an tour
+            </summary>
+            <param name="dto"></param>
+            <returns>The created tour</returns>
+        </member>
+        <member name="M:EventBookingApi.Controllers.ToursController.Update(System.Int32,EventBookingApi.DTOs.UpdateTourDto)">
+            <summary>
+            Updates an tour
+            </summary>
+            <param name="id"></param>
+            <param name="dto"></param>
+            <returns>Updated tour</returns>
+        </member>
+        <member name="M:EventBookingApi.Controllers.ToursController.Delete(System.Int32)">
+            <summary>
+            Deletes an tour
+            </summary>
+            <param name="id"></param>
+            <returns>tour deleted</returns>
+        </member>
+        <member name="T:Program">
+            <summary>
+            Auto-generated public partial Program class for top-level statement apps.
+            </summary>
+        </member>
+    </members>
+</doc>
